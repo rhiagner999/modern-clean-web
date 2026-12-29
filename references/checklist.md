@@ -80,6 +80,21 @@ The full pass is in `clean-code.md`. This list is the short version.
 - [ ] One source of truth for data (plans, counts, filters), not three literals.
 - [ ] Empty state, long text and missing image all handled.
 
+## Security (run `bash assets/security-scan.sh .` first)
+
+The full pass is in `security.md`. This list is the short version.
+
+- [ ] No value from a URL, storage or a third party reaches `innerHTML`, `insertAdjacentHTML`, `document.write`, `eval` or `new Function`.
+- [ ] The payload list renders as text in every input and every query parameter, with a clean console.
+- [ ] No `javascript:` or `data:text/html` URL built from data.
+- [ ] Every external script and stylesheet is pinned to an exact version with `integrity`.
+- [ ] Fonts self-hosted (or the Google Fonts dependency written down).
+- [ ] No secret, `.env`, `.git`, `*.map` or internal note in the published folder.
+- [ ] Meta CSP present and the page still runs; meta referrer present.
+- [ ] Recorded which headers the host cannot set (GitHub Pages cannot set CSP, HSTS or `frame-ancestors`).
+- [ ] No "private" area or JS password on a public page.
+- [ ] Findings table filled in, fixes marked verified.
+
 ## Content
 
 - [ ] Every name, price, date and claim is real and checked.

@@ -101,6 +101,18 @@ The Arabic tells, the direction questions for Arabic products and the merge into
 
 The front-end half is this skill's own: tokens-only CSS, flat specificity, logical properties for RTL, semantic landmarks, `dataset` over index lookups, the three-strikes duplication rule, the ordered refactor pass, and the gate list. The published skills are written for application code and libraries; a hand-built site needs the same discipline applied to markup, cascade and DOM, which none of them cover.
 
+## The security material
+
+`references/security.md` and `assets/security-scan.sh` are this skill's own, built on the published standards. Read on 29 Dec 2026:
+
+- `https://owasp.org/Top10/` - **OWASP Top 10:2025** is the current release, and its list is what `security.md` maps to: A01 Broken Access Control, A02 Security Misconfiguration, A03 Software Supply Chain Failures, A04 Cryptographic Failures, A05 Injection, A06 Insecure Design, A07 Authentication Failures, A08 Software or Data Integrity Failures, A09 Security Logging and Alerting Failures, A10 Mishandling of Exceptional Conditions. The 2021 list is superseded; the supply-chain entry (A03) is new and it is the one that hits a static site hardest.
+- `https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html` - the sink list (framework escape hatches, unvalidated URL values, template injection) and the escaping-by-context rule.
+- `https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html` - what a CSP defends against: inline scripts, remote scripts, `eval`, injected form actions.
+- `https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy` - the directive list and the fact that some directives (`frame-ancestors`, `report-uri`, `sandbox`) are ignored in a `<meta>` policy.
+- Version checks against `https://osv.dev/`; `npm audit --omit=dev` when a `package.json` exists.
+
+What is this skill's own: the static-site threat model (DOM, third-party code, repository), the payload list, the host-by-host header table, the scan script, the severity scale and the findings table. None of the published material is written for a hand-built site on GitHub Pages, where the host cannot set a CSP or an HSTS header and the answer is a meta tag plus an honest report.
+
 ## Limits of this evidence
 
 The measurements are of what the sites ship today; sites change. Type sizes on marketing pages are frequently responsive, so the numbers above are the largest static declaration found, not necessarily what renders at 1440px. Screenshots cannot give exact values, which is why nothing in this skill is derived from the screenshots alone.
