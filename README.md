@@ -15,7 +15,8 @@ The numbers are measured from live sites' own CSS, not guessed from screenshots:
 | `references/motion.md` | Measured easings and durations, reveal and stagger code, reduced motion |
 | `references/arabic.md` | The Arabic/RTL adaptations: no tracking, no caps, taller lines, font choices, bidi |
 | `references/pages.md` | The two registers and the anatomy of pricing, directory, docs, status, auth, changelog |
-| `references/checklist.md` | Anti-slop list and the pre-ship pass |
+| `references/unslop.md` | The anti-default pass: visual, copy and Arabic tells with fixes, the direction step, the hero rules, the render pass |
+| `references/checklist.md` | The pre-ship checklist |
 | `assets/tokens.css` | Tokens and primitives to copy into a project |
 | `assets/starter.html` | A complete Arabic RTL one-page site built with the skill, including a pricing section |
 

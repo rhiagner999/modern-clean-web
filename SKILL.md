@@ -27,7 +27,8 @@ Three tests decide whether a page is in the look:
 5. **Lay out the skeleton** (`references/layout.md`): nav 68px (56px in the product register), hero, proof strip, bento or feature rows, one closing CTA, footer with the wordmark. Section rhythm 96-160px desktop, 56-72px phone. If the site has more than one page, take the page map from `references/pages.md` so the header and footer link every page that exists.
 6. **Write the copy before the visuals.** Label (2-4 words) / headline (2 lines, one idea) / subline (1-2 lines, max 90 characters) / one CTA verb. No "Lorem", no invented numbers.
 7. **Add motion last** (`references/motion.md`): one entrance per section, stagger 60-80ms, 150-200ms hovers, everything transform/opacity only, and a `prefers-reduced-motion` block.
-8. **Run the checklist** (`references/checklist.md`) at 390px and 1280px. Fix, then ship.
+8. **Run the unslop pass** (`references/unslop.md`): audit for the visual, copy and Arabic tells, write the five-line direction, and fix what the findings justify. A tell is a default nobody chose, not proof a machine wrote it - fix, never accuse.
+9. **Run the checklist** (`references/checklist.md`) at 390, 768 and 1280px. Fix, then ship.
 
 ## Rules that never bend
 
@@ -38,6 +39,7 @@ Three tests decide whether a page is in the look:
 - Two radii maximum in a section: pill for controls, 16-24px for panels.
 - No more than two font weights per family, plus the mono.
 - Every image is the real product, a real screenshot, or a real object. No stock people, no 3D blobs, no emoji as icons.
+- Nothing on the page is a default nobody chose. Before shipping, every choice must trace to the subject (`references/unslop.md`).
 - Contrast: body 4.5:1 minimum, display 3:1 minimum. Check the accent against its surface before using it for text.
 - One CTA per screen, repeated word-for-word. Two different CTAs on a hero is a decision the reader should not have to make.
 
@@ -49,7 +51,8 @@ Three tests decide whether a page is in the look:
 - `references/pages.md` - the two registers and the anatomy of pricing, directory, docs, status, auth and changelog pages.
 - `references/motion.md` - measured easings and durations, reveal and stagger code, reduced motion.
 - `references/arabic.md` - the Arabic/RTL adaptations. Read this for any Arabic site.
-- `references/checklist.md` - the anti-slop checklist and the pre-ship pass.
+- `references/unslop.md` - the anti-default pass: visual, copy and Arabic tells with exact fixes, the direction step, the anti-default gate, the hero rules, the render pass.
+- `references/checklist.md` - the pre-ship checklist.
 - `references/sources.md` - the measured corpus: site, fonts, colours, radii, easings, durations, including probot.io for the product register.
 - `assets/tokens.css` - copy-paste tokens and primitives.
 - `assets/starter.html` - a complete one-page site in the look (Arabic RTL, dark). Start from it.
