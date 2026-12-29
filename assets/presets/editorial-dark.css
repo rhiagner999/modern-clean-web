@@ -1,0 +1,58 @@
+/* editorial-dark - preset 1 of 6
+   Measured from: framer.com, dukes.design, vercel.com, probot.io, vetox.io (29 Dec 2026).
+   Near-black surface, one tight grotesque, mono labels, one warm accent.
+   Signature: a 96-124px display line at -0.045em on #0B0B0C, mono label above it, one pill CTA.
+   Do not mix with another preset: copy this file whole. */
+
+:root{
+  /* surface */
+  --bg:#0B0B0C;
+  --bg-raised:#121214;
+  --bg-inset:#17171A;
+  --border:rgba(255,255,255,.08);
+  --border-strong:rgba(255,255,255,.16);
+  --ink:#F4F4F5;
+  --ink-2:#A1A1AA;
+  --ink-3:#6B6B73;
+  --accent:#FF5C35;            /* the one accent: primary button + one word */
+  --accent-ink:#0B0B0C;
+  --lift:6%;                    /* color-mix lift for hover/active surfaces */
+
+  /* type */
+  --font-display:"Inter Tight","Inter",system-ui,sans-serif;
+  --font-sans:"Inter",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;
+  --display:clamp(56px,9vw,124px);
+  --h2:clamp(28px,3.4vw,44px);
+  --lead:clamp(17px,1.5vw,20px);
+  --body:16px;
+  --small:14px;
+  --label:11px;                 /* mono, uppercase, +0.08em */
+  --track-display:-0.045em;
+  --track-display-ar:0em;       /* Arabic: zero tracking, always */
+  --lh-display:0.95;
+  --lh-display-ar:1.2;
+  --lh-body:1.6;
+
+  /* shape */
+  --radius-pill:999px;
+  --radius-panel:20px;
+  --radius-card:16px;
+  --shadow:none;                /* borders, not shadows, on near-black */
+
+  /* space */
+  --nav-h:68px;
+  --section:clamp(56px,10vw,160px);
+  --gutter:clamp(20px,4vw,40px);
+  --content:1120px;
+
+  /* motion */
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  --ease-standard:cubic-bezier(.4,0,.2,1);
+  --dur-enter:600ms;
+  --dur-state:160ms;
+  --stagger:70ms;
+}
+
+/* never in this preset: a serif display, radius 0 panels, a second accent,
+   pastel tints, a 2px border, a shadow under a card. */

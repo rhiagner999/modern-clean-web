@@ -1,0 +1,60 @@
+/* pop-color - preset 5 of 6
+   Measured from: feminist.framer.website (30 Dec 2026): Mona Sans + Recoleta Medium,
+   white page with #FFA5C8 / #FEA268 / #B973FF blocks, radii 20 / 24 / 46 / 100 / 257,
+   display 96px at 0em, line-height 0.9.
+   Signature: white page, one saturated block colour, soft display type, blobs and pills.
+   Do not mix with another preset: copy this file whole. */
+
+:root{
+  /* surface */
+  --bg:#FFFFFF;
+  --bg-raised:#FFFFFF;
+  --bg-inset:#FFF4F8;
+  --border:rgba(0,0,0,.10);
+  --border-strong:rgba(0,0,0,.24);
+  --ink:#000000;
+  --ink-2:#4A4A4A;
+  --ink-3:#8C8C8C;
+  --accent:#FFA5C8;             /* pick ONE per page: #FFA5C8 | #FEA268 | #B973FF */
+  --accent-ink:#000000;
+  --lift:4%;
+
+  /* type */
+  --font-display:"Inter Tight","Manrope",system-ui,sans-serif;
+  --font-soft:"Fraunces",Georgia,serif;   /* the soft serif accent, one line only */
+  --font-sans:"Inter",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;
+  --display:clamp(44px,8vw,96px);
+  --h2:clamp(26px,3.4vw,44px);
+  --lead:clamp(17px,1.4vw,19px);
+  --body:16px;
+  --small:14px;
+  --label:12px;
+  --track-display:0em;
+  --track-display-ar:0em;
+  --lh-display:0.9;
+  --lh-display-ar:1.15;
+  --lh-body:1.45;
+
+  /* shape */
+  --radius-pill:100px;
+  --radius-panel:24px;
+  --radius-card:20px;
+  --radius-blob:46px;
+
+  /* space */
+  --nav-h:68px;
+  --section:clamp(48px,8vw,128px);
+  --gutter:clamp(20px,4vw,40px);
+  --content:1160px;
+
+  /* motion */
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  --ease-standard:cubic-bezier(.4,0,.2,1);
+  --dur-enter:560ms;
+  --dur-state:160ms;
+  --stagger:70ms;
+}
+
+/* never in this preset: three accents in one page, a near-black section,
+   a 0px control radius, a mono display line, a shadow under a coloured block. */

@@ -1,0 +1,60 @@
+/* retro-pixel - preset 6 of 6
+   Measured from: swell-soda.framer.website and retro-pc.framer.website (30 Dec 2026).
+   swell-soda: Bagel Fat One + Manrope on #140307, radii 10 / 18 / 28 / 99, tracking 0.14em on labels,
+   line-height 1 / 0.9. retro-pc: Jersey 10 + Chivo Mono on #010306 with a mint #5DFF9B, radii 2 / 8 / 12.
+   Signature: a deep plum or near-black page, one fat display face, mono uppercase labels, pixel details.
+   Do not mix with another preset: copy this file whole. */
+
+:root{
+  /* surface */
+  --bg:#140307;
+  --bg-raised:#1E0A10;
+  --bg-inset:#2A0E12;
+  --border:rgba(255,243,236,.16);
+  --border-strong:rgba(255,243,236,.32);
+  --ink:#FFF3EC;
+  --ink-2:#C9B7B4;
+  --ink-3:#8E7C7A;
+  --accent:#5DFF9B;             /* mint; swap for #FFB3C7 for the softer variant */
+  --accent-ink:#140307;
+  --lift:8%;
+
+  /* type */
+  --font-display:"Bagel Fat One","Inter Tight",system-ui,sans-serif;
+  --font-pixel:"Jersey 10",var(--font-display);   /* numerals and badges only */
+  --font-sans:"Manrope","Inter",system-ui,sans-serif;
+  --font-mono:"Chivo Mono","JetBrains Mono",ui-monospace,monospace;
+  --display:clamp(44px,7vw,80px);
+  --h2:clamp(26px,3.2vw,44px);
+  --lead:clamp(16px,1.4vw,18px);
+  --body:16px;
+  --small:14px;
+  --label:12px;                 /* mono, uppercase, +0.14em */
+  --track-display:-0.01em;
+  --track-display-ar:0em;
+  --lh-display:1;
+  --lh-display-ar:1.2;
+  --lh-body:1.55;
+
+  /* shape */
+  --radius-pill:99px;
+  --radius-panel:28px;
+  --radius-card:18px;
+  --border-w:2px;
+
+  /* space */
+  --nav-h:64px;
+  --section:clamp(48px,7vw,112px);
+  --gutter:clamp(18px,4vw,36px);
+  --content:1160px;
+
+  /* motion */
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  --ease-standard:cubic-bezier(.4,0,.2,1);
+  --dur-enter:480ms;
+  --dur-state:120ms;
+  --stagger:50ms;
+}
+
+/* never in this preset: a light page, a 1px hairline border, a serif display,
+   three display faces at once, a soft pastel accent. */

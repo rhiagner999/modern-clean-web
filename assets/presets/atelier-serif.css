@@ -1,0 +1,59 @@
+/* atelier-serif - preset 2 of 6
+   Measured from: aldena.framer.media and mirelle.framer.media (Framer templates, 30 Dec 2026).
+   aldena ships Baskervville + Geist on #FFFFFF, display at 200px with -0.04em, radii 0/10/40/100.
+   mirelle is the same family of look with Baskervville + a grotesque for meta text.
+   Signature: a very large serif line on warm white, thin rules, no chromatic accent.
+   Do not mix with another preset: copy this file whole. */
+
+:root{
+  /* surface */
+  --bg:#FFFFFF;
+  --bg-raised:#FAF8F5;
+  --bg-inset:#F3EFE8;
+  --border:rgba(20,17,14,.12);
+  --border-strong:rgba(20,17,14,.28);
+  --ink:#14110E;
+  --ink-2:#5C564C;
+  --ink-3:#8E877B;
+  --accent:var(--ink);          /* no colour accent; the serif is the event */
+  --accent-ink:#FFFFFF;
+  --lift:3%;
+
+  /* type */
+  --font-display:"Baskervville","Instrument Serif",Georgia,serif;
+  --font-sans:"Inter",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;
+  --display:clamp(52px,10vw,160px);
+  --h2:clamp(30px,4vw,56px);
+  --lead:clamp(17px,1.4vw,19px);
+  --body:16px;
+  --small:14px;
+  --label:11px;                 /* mono, uppercase, +0.14em */
+  --track-display:-0.04em;
+  --track-display-ar:0em;
+  --lh-display:0.98;
+  --lh-display-ar:1.25;
+  --lh-body:1.6;
+
+  /* shape */
+  --radius-pill:0px;
+  --radius-panel:10px;
+  --radius-card:0px;
+  --rule:1px solid var(--border);
+
+  /* space */
+  --nav-h:72px;
+  --section:clamp(64px,11vw,176px);
+  --gutter:clamp(20px,4vw,48px);
+  --content:1080px;
+
+  /* motion */
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  --ease-standard:cubic-bezier(.4,0,.2,1);
+  --dur-enter:700ms;
+  --dur-state:200ms;
+  --stagger:80ms;
+}
+
+/* never in this preset: a mono display line, a pill CTA with a bright fill,
+   a 20px+ panel radius, a dark section inside a light page, a second typeface for body. */

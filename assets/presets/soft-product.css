@@ -1,0 +1,59 @@
+/* soft-product - preset 4 of 6
+   Measured from: sarofinance.framer.website and oberon.framer.website (30 Dec 2026).
+   saro: Switzer + Geist Mono, #F1F1F1 page with white cards, display 88px at -0.03em,
+   line-height 1.2, radii 4 / 8 / 24 / 28 / pill 100, mono metadata at 12px.
+   Signature: light page, white cards at 24px, pill buttons, mono numbers, one blue accent.
+   Do not mix with another preset: copy this file whole. */
+
+:root{
+  /* surface */
+  --bg:#F1F1F1;
+  --bg-raised:#FFFFFF;
+  --bg-inset:#E9E9E9;
+  --border:rgba(11,11,12,.08);
+  --border-strong:rgba(11,11,12,.18);
+  --ink:#0B0B0C;
+  --ink-2:#6A6A70;
+  --ink-3:#9A9AA0;
+  --accent:#1F5BE0;             /* the preset's accent slot: swap for the brand colour */
+  --accent-ink:#FFFFFF;
+  --lift:2%;
+
+  /* type */
+  --font-display:"Manrope","Inter",system-ui,sans-serif;
+  --font-sans:"Inter",system-ui,sans-serif;
+  --font-mono:"Geist Mono","JetBrains Mono",ui-monospace,monospace;
+  --display:clamp(44px,6vw,88px);
+  --h2:clamp(26px,3vw,36px);
+  --lead:clamp(16px,1.3vw,18px);
+  --body:15px;                  /* product base, not 16 */
+  --small:13px;
+  --label:12px;                 /* mono, +0.02em, mixed case */
+  --track-display:-0.03em;
+  --track-display-ar:0em;
+  --lh-display:1.1;
+  --lh-display-ar:1.25;
+  --lh-body:1.5;
+
+  /* shape */
+  --radius-pill:100px;
+  --radius-panel:24px;
+  --radius-card:16px;
+  --shadow-soft:0 1px 2px rgba(11,11,12,.06), 0 8px 24px rgba(11,11,12,.06);
+
+  /* space */
+  --nav-h:72px;
+  --section:clamp(48px,7vw,112px);
+  --gutter:clamp(20px,3vw,32px);
+  --content:1200px;
+
+  /* motion */
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  --ease-standard:cubic-bezier(.4,0,.2,1);
+  --dur-enter:520ms;
+  --dur-state:150ms;
+  --stagger:60ms;
+}
+
+/* never in this preset: a serif display, a 0px control radius, a near-black page,
+   a display line above 100px, borders on both the card and its container. */
