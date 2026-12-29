@@ -29,7 +29,8 @@ Three tests decide whether a page is in the look:
 7. **Add motion last** (`references/motion.md`): one entrance per section, stagger 60-80ms, 150-200ms hovers, everything transform/opacity only, and a `prefers-reduced-motion` block.
 8. **Run the unslop pass** (`references/unslop.md`): audit for the visual, copy and Arabic tells, write the five-line direction, and fix what the findings justify. A tell is a default nobody chose, not proof a machine wrote it - fix, never accuse.
 9. **Run the clean-code pass** (`references/clean-code.md`): delete, rename, extract, flatten, tokenise. The page you hand over is source, not a screenshot - a stranger has to find the line to change in one search.
-10. **Run the checklist** (`references/checklist.md`) at 390, 768 and 1280px. Fix, then ship.
+10. **Run the security pass** (`references/security.md`): run `assets/security-scan.sh` on the project, throw the payload list at every input and query parameter, check the deployed headers, and write the findings table. Nothing from outside the page becomes markup; nothing secret is in the page.
+11. **Run the checklist** (`references/checklist.md`) at 390, 768 and 1280px. Fix, then ship.
 
 ## Rules that never bend
 
@@ -44,6 +45,9 @@ Three tests decide whether a page is in the look:
 - Raw values live in `tokens.css` and nowhere else: no hex, px or ms in a component file, no magic number, no `!important` outside one documented utility.
 - Markup is semantic before it is styled: one `h1`, landmarks, a real `<button>` or `<a>` behind every control, a `<label for>` on every input, `alt` that says what the image means.
 - Nothing dead ships: no commented-out markup, no unused CSS, no `console.log`, no second way to do the same thing in the same file.
+- Nothing from outside the page ever becomes markup: URL parameters, storage and third-party data go in with `textContent`, never `innerHTML`, and never into `href`/`src` without a scheme allowlist.
+- No secret in the page or the repo. An external script or stylesheet is pinned to an exact version with `integrity`, and fonts are self-hosted.
+- The security pass ends with a findings table. Never claim a page is "secure" or has "zero vulnerabilities" - state what was tested, what was fixed, and what the host makes impossible.
 - Contrast: body 4.5:1 minimum, display 3:1 minimum. Check the accent against its surface before using it for text.
 - One CTA per screen, repeated word-for-word. Two different CTAs on a hero is a decision the reader should not have to make.
 
@@ -57,10 +61,12 @@ Three tests decide whether a page is in the look:
 - `references/arabic.md` - the Arabic/RTL adaptations. Read this for any Arabic site.
 - `references/unslop.md` - the anti-default pass: visual, copy and Arabic tells with exact fixes, the direction step, the anti-default gate, the hero rules, the render pass.
 - `references/clean-code.md` - the source-quality pass: names, file structure, semantic HTML, CSS and JS rules, duplication, comments, the refactor order, the gate and the self-audit.
+- `references/security.md` - the security pass: what applies to a static site against OWASP Top 10:2025, the DOM XSS rules, the payload test, supply chain, the headers a host can and cannot set, the findings table.
 - `references/checklist.md` - the pre-ship checklist.
 - `references/sources.md` - the measured corpus: site, fonts, colours, radii, easings, durations, including probot.io for the product register.
 - `assets/tokens.css` - copy-paste tokens and primitives.
 - `assets/starter.html` - a complete one-page site in the look (Arabic RTL, dark). Start from it.
+- `assets/security-scan.sh` - the static half of the security pass: run `bash security-scan.sh .` in a project root and fix what it lists.
 
 ## Done when
 
@@ -69,4 +75,5 @@ Three tests decide whether a page is in the look:
 - Every fact, price, name and date on it is real and checked.
 - Motion respects reduced-motion, and no animation runs on scroll-jacking or blocks reading.
 - The source passes the gate in `references/clean-code.md`: tokens only, no dead code, no magic numbers, semantic markup.
+- The security pass is done and its findings table is filled in: no HIGH finding open, the payload test ran, the headers are recorded.
 - The checklist in `references/checklist.md` is green.
