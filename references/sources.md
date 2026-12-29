@@ -77,6 +77,29 @@ Every family recommended in `type.md` was checked against the Google Fonts CSS A
 
 `https://godly.website/` (redirects, alive), `https://minimal.gallery/` (opened), `https://www.onepagelove.com/`, `https://www.awwwards.com/`. Framer's own showcase and template market is the fastest place to see this look applied to real products, which is why the second reference screenshot comes from that class.
 
+## The Framer template study (30 Dec 2026)
+
+Twelve Framer marketplace templates were fetched and their own HTML/CSS read to extract fonts, sizes, tracking, line-height, radii and surface colours - `framer.com/marketplace/templates/<slug>` for the page, then each template's live site on its `framer.website` / `framer.media` / `framer.app` domain:
+
+| Template | Live site | Measured |
+| --- | --- | --- |
+| aldena | `aldena.framer.media` | Baskervville + Geist, white, display 200px, -0.04em, lh 0.98, radii 0/10/40/100 |
+| mirelle | `mirelle.framer.media` | Baskervville + BDO Grotesk, white, circles, -0.03em |
+| ann-atelier | `fabulous-mortgage-236937.framer.app` | Inter only, 16px base - a thin marketing shell, useful as the "too little" control |
+| forma-design-studio | `forma-design-studio.framer.website` | Neue Montreal + Libre Caslon Condensed, #F3F4F6 / #111111, display 220px, -0.01em, lh 1.05, radii 8-10 |
+| serinmedia | `serinmedia.framer.website` | Work Sans, radius 16, display -0.05em |
+| sarofinance | `sarofinance.framer.website` | Switzer + Geist Mono, #F1F1F1, display 88px, -0.03em, radii 4/8/24/28/100 |
+| oberon | `oberon.framer.website` | Inter + Geist Mono, white, display 75px, no radius |
+| feminist | `feminist.framer.website` | Mona Sans + Recoleta Medium, #FFA5C8 / #FEA268 / #B973FF, display 96px, lh 0.9, radii 20/24/46/100/257 |
+| swell-soda | `swell-soda.framer.website` | Bagel Fat One + Manrope, #140307, display 302px, radii 10/18/28/99, labels +0.14em |
+| retro-pc | `retro-pc.framer.website` | Jersey 10 + Chivo Mono, #010306 + #5DFF9B, radii 2/8/12, display 190px |
+| quadro | `quadro-template.framer.website` | Figtree + Aspekta, black + #0080ff / #ff595c, display 600px, radii 8/200/999 |
+| asher-vale | `ashervale.framer.website` | Manrope + Host Grotesk, white, display 140px, radius 10 |
+
+What the twelve agree on, and what `references/styles.md` encodes: the templates that look best are not the ones with the most colours - they are the ones with one enormous display line, one family carrying it, and a radius language that stays inside a narrow band. Four of the twelve use a custom or licensed face (Neue Montreal, Switzer, Mona Sans, Aspekta), which is why every preset names a free substitute; all substitutes were checked against the Google Fonts CSS API.
+
+What this study changed: the skill no longer has one look. Six presets came out of it (`editorial-dark`, `atelier-serif`, `studio-swiss`, `soft-product`, `pop-color`, `retro-pixel`), each with its own tokens file and a "never" list, plus the ask-first step and variant mode that stop two styles bleeding into one page.
+
 ## The unslop material
 
 `references/unslop.md` merges the published anti-slop skills with this skill's own type, colour and Arabic rules. Read on 29 Dec 2026:

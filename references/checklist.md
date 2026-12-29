@@ -65,6 +65,18 @@ The full pass is in `unslop.md`: the visual tells, the copy tells, the Arabic te
 - [ ] Fonts: two families maximum, `display=swap`, and only the weights used.
 - [ ] No animation library for what 30 lines of CSS and one IntersectionObserver can do.
 
+## Style lock (one preset, no bleed)
+
+The six presets and the ask-first step are in `styles.md`.
+
+- [ ] The user chose the preset, or the choice is named in the reply with the reason.
+- [ ] Every hex, radius, duration and family comes from that one preset file.
+- [ ] No value borrowed from another preset (check: `grep -n 'radius\|accent' tokens.css`).
+- [ ] No hex outside the tokens file (`grep -rn '#[0-9a-fA-F]\{3,8\}' index.html assets/css/ | grep -v tokens.css`).
+- [ ] One display family, one body family, one mono - the ones the preset names.
+- [ ] If there are variants, each is a whole separate page and only one is published.
+- [ ] The preset's own "never" list was respected (it is at the bottom of each preset file).
+
 ## Clean source (any one of these and the page is not finished)
 
 The full pass is in `clean-code.md`. This list is the short version.
