@@ -1,0 +1,65 @@
+# Checklist
+
+Run this before showing the page. Every line is a defect if it fails.
+
+## The look
+
+- [ ] One accent colour, on the primary button and one word, nowhere else.
+- [ ] The display line is 44px or more on a phone, and it says something specific.
+- [ ] There is a mono label above the hero headline, 11-12px, `--ink-2`.
+- [ ] Body copy is 15-16px desktop, 16px phone, `--ink-2`, line-height 1.6.
+- [ ] One CTA per screen, same words everywhere.
+- [ ] Cards use borders, not shadows, on dark.
+- [ ] Two radii in the section at most (pill + one panel radius).
+- [ ] Section padding is 96-160px desktop, 56-72px phone, and consistent.
+
+## Anti-slop (any one of these and it looks generated)
+
+- [ ] No blue-to-purple gradient anywhere.
+- [ ] No glassmorphism over a gradient.
+- [ ] No emoji used as an icon.
+- [ ] No three identical cards with an icon, a title and one line, repeated three times.
+- [ ] No invented metrics ("+500% growth", "10k users") unless they are real.
+- [ ] No stock photo of people pointing at a laptop.
+- [ ] No lorem, no placeholder brand names, no "Your tagline here".
+- [ ] No more than two font weights per family.
+- [ ] No centred paragraph longer than two lines.
+- [ ] No animation on everything - one entrance per section.
+
+## Responsive
+
+- [ ] 320px, 390px, 768px, 1280px all read with no horizontal scroll.
+- [ ] The hero CTA is visible without scrolling on a 390x844 screen.
+- [ ] Tap targets >= 44px.
+- [ ] Long Arabic words and long Latin product names both wrap without overflow.
+- [ ] Images have width/height or aspect-ratio set, so nothing jumps.
+
+## Arabic (skip for a Latin-only page)
+
+- [ ] No `letter-spacing` on Arabic text.
+- [ ] No uppercase or italic on Arabic.
+- [ ] Display line-height >= 1.15, body >= 1.7.
+- [ ] `dir="rtl"`, logical properties, arrows flipped.
+- [ ] Latin runs and numbers wrapped in `<bdi>`.
+
+## Motion and accessibility
+
+- [ ] `prefers-reduced-motion` block present and tested.
+- [ ] Only `transform` and `opacity` animate.
+- [ ] Nothing delays reading for more than 400ms.
+- [ ] Focus rings visible on every control (2px, accent or `--ink`, 2px offset).
+- [ ] Contrast: body >= 4.5:1, display >= 3:1, accent text >= 4.5:1.
+- [ ] Keyboard: tab order matches the visual order, skip link present.
+
+## Performance
+
+- [ ] Hero image under 300KB, served as WebP or AVIF, `loading="eager"` and `fetchpriority="high"`.
+- [ ] Everything below the fold `loading="lazy"`.
+- [ ] Fonts: two families maximum, `display=swap`, and only the weights used.
+- [ ] No animation library for what 30 lines of CSS and one IntersectionObserver can do.
+
+## Content
+
+- [ ] Every name, price, date and claim is real and checked.
+- [ ] The page works with the images removed (hierarchy survives).
+- [ ] The page works with the colour removed (hierarchy survives).
