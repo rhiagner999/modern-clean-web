@@ -21,6 +21,10 @@ Sizes are CSS `clamp()` so one rule covers phone and desktop. The phone value is
 
 Measured reference points: Dukes sets its hero at 124px with `letter-spacing: -0.065em` and `line-height: 0.9`; Framer's largest in-page type is 54px; Vercel's biggest step is 48px; Raycast's UI runs 11-14px; Resend reaches `6rem` for its statement line. Product UI stays small (12-14px) while marketing display goes huge - do not use one scale for both.
 
+### The product scale, if the site is an app
+
+Real product sites use a tighter ladder and a 15px base (measured on vetox.io): 12 / 14 / **15** / 18 / 20 / 24 / 30 / 36 / 48 / 60 / 72px, with 4px spacing and 2-12px radii. Marketing headings stop at 36-48; only the hero goes past that. Use this ladder for anything with a dashboard, docs or a table in it, and the clamp() scale above for a landing page.
+
 ## Tracking and line-height by size
 
 Big type needs the letters pulled together and the lines pulled together; small type needs neither.

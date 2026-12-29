@@ -45,6 +45,30 @@ Type: body Inter 16px; nav wordmark 24px/600 with 3px tracking; page title 40px/
 
 What it teaches that the marketing sites do not: a product register (smaller titles, 4-6px radii, 90-150ms state changes) that still belongs to the same family as a huge-type landing page; a pricing page anatomy (segmented product switcher, billing toggle with a "Better deal" chip, 24px cards with the price as display type and the real billed total underneath); a directory anatomy (one filter row of search + two selects + a toggle, a chip row, a three-up card grid with exactly one highlighted result); and a status page that states its own refresh interval and shows 100 small squares instead of a table. All of it is in `pages.md`.
 
+## vetox.io, page by page (29 Dec 2026)
+
+A Next.js product site for a Discord bot. Pages read: `/` (home), `/features`, `/commands`, `/blog`, `/about`, `/contact`, `/affiliates`, `/policy`, plus the `/dashboard` and `/auth/login` routes behind sign-in.
+
+Its token system, read from the site's own CSS:
+
+| Group | Values |
+| --- | --- |
+| Neutral ramp | `#0d0d0e`, `#111113`, `#28282a`, `#424245`, `#58585c`, `#6e6f73`, `#848589`, `#9a9ba0`, `#c6c7ce` |
+| Brand ramp | `#174a91`, `#1168e4`, `#2386f8`, `#2f9fff`, `#56beff`, `#8cd6ff`, `#afe1ff`, `#c5e8ff` |
+| Semantic aliases | `--color-canvas`, `--color-fg`, `--color-control`, `--color-brand`, `--color-brand-strong`, `--color-danger`, `--color-danger-surface` |
+| Radii | 2, 4, 6, 8, 12px, inputs 10px, avatars 18px |
+| Type scale | 12, 14, **15 (base)**, 18, 20, 24, 30, 36, 48, 60, 72 |
+| Layout | header 56px, sidebar 302px, spacing unit 4px |
+| Techniques | surfaces built with `color-mix(in oklab, ...)` and a lift variable, so hover and raised states derive from one number |
+
+What it teaches that neither the marketing sites nor probot.io did:
+
+1. **A token architecture** - neutral ramp, brand ramp, semantic aliases - so one `--color-brand` swap restyles the site. `color.md` now carries the block.
+2. **A 15px base with a 12-72 scale** and small radii (2-12px): the most common real product scale, and different from the 16px/24px marketing defaults.
+3. **The hero patterns**: a rolling member count above the H1, a status pill beside it, a two-clause headline ("Your server never sleeps. Neither does Vetox."), two CTAs, and the actual dashboard as the hero image at 2880x1800 with `fetchpriority="high"` and a full `srcset`.
+4. **Three-beat section headlines**: "Every job. One bot. All on the free plan." Each clause ends on a benefit, not a feature name.
+5. **A complete site map**: home, features index, commands, blog hub, about, contact, affiliates, policy - and what each page owes the reader. `pages.md` now carries the map, the about page, the blog hub, the contact page and the legal page.
+
 ## Fonts
 
 Every family recommended in `type.md` was checked against the Google Fonts CSS API on 29 Dec 2026 and returned 200: IBM Plex Sans Arabic, Rubik, Cairo, Almarai, Noto Kufi Arabic, Readex Pro, Tajawal, Alexandria, Baloo Bhaijaan 2, Inter, Inter Tight, Geist, Geist Mono, Instrument Sans, Instrument Serif, JetBrains Mono, Space Grotesk, Manrope, Plus Jakarta Sans, Sora, Outfit, DM Sans, Bricolage Grotesque, EB Garamond. General Sans and Satoshi are not on Google Fonts (they return 400) - they are free from Fontshare.

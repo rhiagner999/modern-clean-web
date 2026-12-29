@@ -55,6 +55,66 @@ Rules: the yearly price must be computed from the real total, never invented; th
 - A grid of small squares (12-16px, 2-3px gap, 4px radius) when the product has many units: 100 squares read as health at a glance, a table of 100 rows does not.
 - The page must state its own freshness. A status page without a timestamp is decoration.
 
+
+## Hero patterns that carry a product site
+
+Measured on vetox.io's home page (29 Dec 2026), in order:
+
+1. **A live number above the headline.** An odometer-style counter ("20,000+ members") that rolls on load, 32-48px, 600, sitting above the H1 with no label under it. It is the first thing the eye lands on and it says scale before the promise.
+2. **A status pill beside it**: a 6px dot plus two words ("Vetox status"), 12px, inside a pill with a 1px border. It borrows the language of a status page to look alive.
+3. **A two-clause headline**: "Your server never sleeps. Neither does Vetox." One sentence, two beats, the product named in the second beat. Not a slogan, not a question.
+4. **Two CTAs**: a filled pill and a bordered one ("Add to Discord" / "Open dashboard"), 12px apart, same height, one verb each.
+5. **The product screenshot as the hero image**, 12px radius, eager-loaded with `fetchpriority="high"` and a full `srcset`. Not an illustration, not a 3D object - the actual dashboard, at 2880x1800, so it reads on retina.
+
+Three-beat section headlines follow the same discipline: "Every job. One bot. All on the free plan.", "Locked down, day and night. Five layers of protection.", "A bad night, undone. One restore puts it all back." Each is two or three short clauses with a full stop between them, and each ends on the benefit, not the feature name.
+
+## A whole site, not one page
+
+A product site that only has a landing page looks unfinished the moment someone clicks. The minimum set, with what each page owes the reader:
+
+| Page | What it must contain |
+| --- | --- |
+| Home | Hero with the live number and the product shot, one proof line, 3-5 feature blocks, a closing CTA |
+| Features (index) | Every feature as a short card, grouped (server / account / support), each linking to its detail |
+| Commands / reference | A searchable list, grouped by category, each entry with a signature, one sentence and an example |
+| Pricing | `pages.md#pricing-page` |
+| About | Who is behind it (real names, photos), the mission in 3-4 sentences, the values as 4 short blocks, how to reach you |
+| Blog or guides hub | A lead story, then categories (updates / guides / comparisons), then a line on how you research or test |
+| Contact | The fastest channel first, who answers, what to include, what not to send |
+| Legal (privacy, terms) | Real sections with anchors, a "last updated" date, no walls of capitals |
+| Affiliates or referral | What the person gets, what you get, the rules, and a sign-in to apply |
+| Status / changelog | `pages.md#status-page` and `pages.md#changelog` |
+
+Every page carries the same header, the same footer with the same four link columns, and the same container width. The footer is the site's table of contents; if a page exists it is linked there.
+
+## About page
+
+- H1 is the page name, not a slogan ("About Vetox").
+- "Who we are": one paragraph, then the people as 2-4 cards - a round photo, first name, one line of role. Real photos, not avatars.
+- "Our mission": three or four sentences, no bullet list.
+- "What we build": a short list of the actual products, each one line.
+- "What we stand for": exactly four value blocks (privacy, transparency, community, accessibility in the reference), each a title plus two lines.
+- "Talk to us": the support server and the email as two labelled links.
+
+## Blog or guides hub
+
+- H1 describes the content, not the brand ("Discord bot guides, rankings and comparisons").
+- One lead story at the top, full width, with a 16:9 image, a category label and a date.
+- Then category rails: Latest / Updates / Guides / Comparisons, each three cards maximum on the page.
+- A "How we research" block: three or four lines saying how items were tested and how often the page is refreshed. This is the trust move that separates a real hub from an SEO farm.
+- Cards: image 16:9, category label 11-12px mono or caps, title 20-24px two lines max, date 13px. No excerpt longer than two lines.
+
+## Contact page
+
+- The fastest channel first, as a card with a button, not a paragraph.
+- "Before you write": three bullets on what to include so the first reply can solve it.
+- "Who you are writing to": names and roles, so the reader knows a person answers.
+- A form only if someone actually reads it. Otherwise a mailto and a server invite.
+
+## Legal page
+
+Long-form, 68-72ch column, h2 sections with anchors, a sticky table of contents on desktop, a "last updated" line at the top. 16px body, 1.7 line-height, 32-40px between sections. No cards, no colour except links.
+
 ## Auth and empty states
 
 - Sign-in: one card, 400-440px, centred, 24px radius, the product mark above it, one primary button, one quiet line under it. Nothing else on the screen.
