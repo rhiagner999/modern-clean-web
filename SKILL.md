@@ -24,14 +24,14 @@ Three tests decide whether a page is in the look:
 2. **Read the brief for one sentence.** Write the single claim the page makes, in the user's own words. If you cannot, ask. Every section either supports that sentence or gets cut.
 3. **Pick the surface.** Dark (`#0B0B0C`-`#111214`) for products, tools, portfolios, anything with screenshots or glow. Light (`#FFFFFF`/`#FAFAFA`) for editorial, services, docs, B2B. Never mid-grey. Tokens in `assets/tokens.css`.
 4. **Pick the type pairing** (`references/type.md`): one grotesque for everything, optionally one serif for a single line, one mono for labels and metadata. Arabic: one Arabic family that carries Latin too, and read `references/arabic.md` before you write a single rule.
-5. **Lay out the skeleton** (`references/layout.md`): nav 68px, hero, proof strip, bento or feature rows, one closing CTA, footer with the wordmark. Section rhythm 96-160px desktop, 56-72px phone.
+5. **Lay out the skeleton** (`references/layout.md`): nav 68px (56px in the product register), hero, proof strip, bento or feature rows, one closing CTA, footer with the wordmark. Section rhythm 96-160px desktop, 56-72px phone. If the site has more than one page, take the page map from `references/pages.md` so the header and footer link every page that exists.
 6. **Write the copy before the visuals.** Label (2-4 words) / headline (2 lines, one idea) / subline (1-2 lines, max 90 characters) / one CTA verb. No "Lorem", no invented numbers.
 7. **Add motion last** (`references/motion.md`): one entrance per section, stagger 60-80ms, 150-200ms hovers, everything transform/opacity only, and a `prefers-reduced-motion` block.
 8. **Run the checklist** (`references/checklist.md`) at 390px and 1280px. Fix, then ship.
 
 ## Rules that never bend
 
-- One accent colour. It appears on the primary button, one highlighted word, and nowhere else.
+- One accent colour. It appears on the primary button, one highlighted word, and nowhere else. In tokens, build a neutral ramp plus a brand ramp and point semantic aliases at them (`references/color.md`), so the accent can be swapped in one place.
 - Display type gets negative tracking in Latin (-0.02 to -0.045em) and zero tracking in Arabic. Arabic also gets line-height 1.15-1.3 where Latin gets 0.95-1.05.
 - Body text never below 16px on phones, 15px on desktop marketing pages, 14px in product UI.
 - Borders, not shadows, on dark surfaces: `1px solid rgba(255,255,255,.08)`. A shadow on near-black is invisible dirt.
