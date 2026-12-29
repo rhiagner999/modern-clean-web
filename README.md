@@ -1,0 +1,30 @@
+# modern-clean-web
+
+A working skill for building websites in the current "modern clean" look: near-black or pure-white surface, huge tight-set type, one accent colour, mono labels, media inside the headline, bento grids, calm motion - in either the marketing register or the product register (dashboards, docs, pricing, directories, status pages).
+
+The numbers are measured from live sites' own CSS, not guessed from screenshots: Framer, Vercel, Linear, Raycast, Resend, Cal.com, Sam Dukes and probot.io. `references/sources.md` records what was read and when.
+
+## What is inside
+
+| Path | What it is |
+| --- | --- |
+| `SKILL.md` | The method: the eight steps, the non-negotiables, the done test |
+| `references/type.md` | Scale, weights, tracking, line-height, font pairings, media inside a headline |
+| `references/color.md` | Dark and light palettes, accent choice, borders over shadows, contrast |
+| `references/layout.md` | Grid, section rhythm, hero, bento, feature rows, footer, responsive rules |
+| `references/motion.md` | Measured easings and durations, reveal and stagger code, reduced motion |
+| `references/arabic.md` | The Arabic/RTL adaptations: no tracking, no caps, taller lines, font choices, bidi |
+| `references/pages.md` | The two registers and the anatomy of pricing, directory, docs, status, auth, changelog |
+| `references/checklist.md` | Anti-slop list and the pre-ship pass |
+| `assets/tokens.css` | Tokens and primitives to copy into a project |
+| `assets/starter.html` | A complete Arabic RTL one-page site built with the skill, including a pricing section |
+
+## Use it
+
+Point an agent at `SKILL.md` and ask for the page: "build a landing page / pricing page / docs page in this style". Or open `assets/starter.html`, replace the copy, and keep the tokens.
+
+Arabic is a first-class case here: the tracking, line-height, weight and bidi rules in `references/arabic.md` are what stop a copied Latin layout from breaking in Arabic.
+
+## Licence
+
+Free to use and change.
