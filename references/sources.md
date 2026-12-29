@@ -100,6 +100,21 @@ What the twelve agree on, and what `references/styles.md` encodes: the templates
 
 What this study changed: the skill no longer has one look. Six presets came out of it (`editorial-dark`, `atelier-serif`, `studio-swiss`, `soft-product`, `pop-color`, `retro-pixel`), each with its own tokens file and a "never" list, plus the ask-first step and variant mode that stop two styles bleeding into one page.
 
+## The font catalogue (30 Dec 2026)
+
+`references/fonts.md` is a licence-first catalogue of 26 Arabic families, 35 Latin families and a Fontshare block. Every entry was checked at its own source that day:
+
+- `https://fonts.google.com/metadata/fonts` - the family list (1,961 families); every name in the catalogue exists there.
+- `https://github.com/google/fonts` - each family's `ofl/`, `apache/` or `ufl/` directory, checked one by one. All 68 Google families in the catalogue resolved to `ofl/`, i.e. SIL Open Font License 1.1.
+- `https://fonts.google.com/faq` - Google's own statement that its fonts are open source, usable commercially, with OFL the most common licence.
+- `https://www.fontshare.com/licenses/itf-ffl` - ITF Free Font License v2.0 (17 Aug 2026): free for personal and commercial use, proprietary freeware, no redistribution of the font files.
+- `https://font.thmanyah.com/` and `https://ask.thmanyah.com/خط-ثمانية-للجميع` - خط ثمانية and its terms, updated 21 Oct 2026: use on personal and commercial projects including websites and apps; no modification, renaming, republishing, **redistribution, upload or hosting for download**.
+
+Two findings worth recording, because the common claims are wrong:
+
+1. **Thmanyah is not OFL.** Several third-party mirrors and NPM packages ship an OFL `LICENSE` next to the font. The publisher's own page says otherwise and is narrower, so `fonts.md` treats Thmanyah as its own licence and forbids committing or hosting the files.
+2. **Fontshare is not OFL either,** for its closed-source half. It is free for commercial use, but the files are ITF's property and cannot be redistributed as a font.
+
 ## The unslop material
 
 `references/unslop.md` merges the published anti-slop skills with this skill's own type, colour and Arabic rules. Read on 29 Dec 2026:

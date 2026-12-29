@@ -65,6 +65,19 @@ The full pass is in `unslop.md`: the visual tells, the copy tells, the Arabic te
 - [ ] Fonts: two families maximum, `display=swap`, and only the weights used.
 - [ ] No animation library for what 30 lines of CSS and one IntersectionObserver can do.
 
+## Fonts (licence before file)
+
+The short lists, the six preset pairings and every licence are in `fonts.md`.
+
+- [ ] Two families plus one mono, no more.
+- [ ] The Arabic family comes first in every stack, before the Latin one.
+- [ ] Arabic body is a text face, not a display face (Lalezar, Rakkas, Marhey, Baloo, Aref Ruqaa, Qahiri are one-line faces).
+- [ ] Every family's licence is recorded: OFL for Google Fonts, ITF FFL for Fontshare, the publisher's own terms for Thmanyah.
+- [ ] خط ثمانية is not committed, bundled, or hosted for download anywhere.
+- [ ] The licence file ships next to the fonts (`OFL.txt`, the ITF licence).
+- [ ] Self-hosted woff2, `font-display: swap`, `preload` only for the face above the fold, `unicode-range` on the Arabic face.
+- [ ] No Google Fonts `<link>` and no Fontshare API in production.
+
 ## Style lock (one preset, no bleed)
 
 The six presets and the ask-first step are in `styles.md`.
