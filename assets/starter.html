@@ -3,6 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- CSP: this starter stays one file, so its CSS and JS are inline and the policy allows
+     'unsafe-inline'. Split them into assets/css and assets/js (references/clean-code.md),
+     then drop 'unsafe-inline' and use the stricter policy in references/security.md.
+     Fonts come from Google Fonts here; self-host the woff2 before shipping and remove
+     fonts.googleapis.com / fonts.gstatic.com from this policy. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'self'; object-src 'none'">
 <title>مِداد — من المحاضرة لملزمة في دقيقة</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -175,6 +182,30 @@ footer{border-top:1px solid var(--border);padding-top:clamp(40px,6vw,72px)}
   *{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   html{scroll-behavior:auto}
 }
+
+/* wave bars inside the headline (was inline height) */
+.inline-media--wave i:nth-child(1){height:30%}
+.inline-media--wave i:nth-child(2){height:70%}
+.inline-media--wave i:nth-child(3){height:45%}
+.inline-media--wave i:nth-child(4){height:90%}
+.inline-media--wave i:nth-child(5){height:55%}
+/* equaliser in the phone (was inline animation-delay) */
+.wave i:nth-child(1){animation-delay:0s}
+.wave i:nth-child(2){animation-delay:.1s}
+.wave i:nth-child(3){animation-delay:.2s}
+.wave i:nth-child(4){animation-delay:.3s}
+.wave i:nth-child(5){animation-delay:.15s}
+.wave i:nth-child(6){animation-delay:.25s}
+.wave i:nth-child(7){animation-delay:.05s}
+.wave i:nth-child(8){animation-delay:.35s}
+.wave i:nth-child(9){animation-delay:.2s}
+.wave i:nth-child(10){animation-delay:.1s}
+.wave i:nth-child(11){animation-delay:.3s}
+.wave i:nth-child(12){animation-delay:.05s}
+/* spacing utilities (replaces one-off style attributes) */
+.mt-18{margin-top:18px} .mt-20{margin-top:20px} .mt-24{margin-top:24px}
+.pt-0{padding-top:0} .mx-auto{margin-inline:auto} .center{text-align:center}
+.narrow-24{max-width:24ch}
 </style>
 </head>
 <body>
@@ -198,7 +229,7 @@ footer{border-top:1px solid var(--border);padding-top:clamp(40px,6vw,72px)}
         <span class="label">نسخة تجريبية — 2026</span>
         <h1 class="display">
           سجّل المحاضرة،
-          وارجع منها بـ<span class="inline-media inline-media--wave" aria-hidden="true"><i style="height:30%"></i><i style="height:70%"></i><i style="height:45%"></i><i style="height:90%"></i><i style="height:55%"></i></span>
+          وارجع منها بـ<span class="inline-media inline-media--wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
           ملزمة جاهزة.
         </h1>
         <p class="lead">مِداد يسمع المحاضرة، يرتّبها في نقاط مرتبة، ويطلعلك أسئلة تذاكر منها قبل الامتحان.</p>
@@ -212,7 +243,7 @@ footer{border-top:1px solid var(--border);padding-top:clamp(40px,6vw,72px)}
         <div class="phone-screen">
           <div class="phone-top"><span>مِداد</span><span class="rec">REC 00:42</span></div>
           <div class="wave">
-            <i style="animation-delay:0s"></i><i style="animation-delay:.1s"></i><i style="animation-delay:.2s"></i><i style="animation-delay:.3s"></i><i style="animation-delay:.15s"></i><i style="animation-delay:.25s"></i><i style="animation-delay:.05s"></i><i style="animation-delay:.35s"></i><i style="animation-delay:.2s"></i><i style="animation-delay:.1s"></i><i style="animation-delay:.3s"></i><i style="animation-delay:.05s"></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
           </div>
           <div class="note-card">
             <span class="tag">ملزمة المحاضرة</span>
@@ -239,7 +270,7 @@ footer{border-top:1px solid var(--border);padding-top:clamp(40px,6vw,72px)}
   <section class="section" id="features">
     <div class="wrap">
       <span class="label" data-reveal>المميزات</span>
-      <h2 class="h2" style="margin-top:18px;max-width:24ch" data-reveal>كل اللي بتحتاجه عشان تحوّل ساعتين كلام لورقة واحدة تذاكر منها.</h2>
+      <h2 class="h2 mt-18 narrow-24" data-reveal>كل اللي بتحتاجه عشان تحوّل ساعتين كلام لورقة واحدة تذاكر منها.</h2>
       <div class="bento">
         <div class="cell w8" data-reveal data-stagger>
           <h3 class="h3">ملزمة مرتّبة، مش نص طويل</h3>
@@ -280,7 +311,7 @@ footer{border-top:1px solid var(--border);padding-top:clamp(40px,6vw,72px)}
     </div>
   </section>
 
-  <section class="section" id="how" style="padding-top:0">
+  <section class="section pt-0" id="how">
     <div class="wrap">
       <div class="feature">
         <div class="feature-text">
@@ -315,12 +346,12 @@ footer{border-top:1px solid var(--border);padding-top:clamp(40px,6vw,72px)}
   </section>
 
 
-  <section class="section" id="pricing-plans" style="padding-top:0">
+  <section class="section pt-0" id="pricing-plans">
     <div class="wrap">
       <div class="pricing-head">
         <span class="label" data-reveal>الأسعار</span>
-        <h2 class="h2" data-reveal style="margin-top:18px">خطة واحدة واضحة، أو خطة لفريق.</h2>
-        <p class="lead" data-reveal style="margin-inline:auto">الأسعار بالجنيه المصري، والدفع شهري أو سنوي. السنوي بيوفّر شهرين.</p>
+        <h2 class="h2 mt-18" data-reveal>خطة واحدة واضحة، أو خطة لفريق.</h2>
+        <p class="lead mx-auto" data-reveal>الأسعار بالجنيه المصري، والدفع شهري أو سنوي. السنوي بيوفّر شهرين.</p>
         <div class="billing" role="tablist" aria-label="مدة الدفع">
           <button type="button" class="billing-opt is-on" data-cycle="monthly" role="tab" aria-selected="true">شهري</button>
           <button type="button" class="billing-opt" data-cycle="yearly" role="tab" aria-selected="false">سنوي <span class="chip-new">وفّر 17%</span></button>
@@ -354,14 +385,14 @@ footer{border-top:1px solid var(--border);padding-top:clamp(40px,6vw,72px)}
           <a class="btn" href="#start">اشترك في برو <span class="arrow">←</span></a>
         </article>
       </div>
-      <p class="meta" style="text-align:center;margin-top:24px">الأسعار شاملة الضريبة. تقدر تلغي في أي وقت.</p>
+      <p class="meta center mt-24">الأسعار شاملة الضريبة. تقدر تلغي في أي وقت.</p>
     </div>
   </section>
 
   <section class="cta" id="start">
     <div class="wrap">
       <span class="label" data-reveal>مجاني في النسخة التجريبية</span>
-      <h2 class="h2" data-reveal style="margin-top:20px">جرّب محاضرة واحدة، وشوف الفرق.</h2>
+      <h2 class="h2 mt-20" data-reveal>جرّب محاضرة واحدة، وشوف الفرق.</h2>
       <a class="btn" href="#" data-reveal>حمّل مِداد <span class="arrow">←</span></a>
       <p class="meta" data-reveal>من غير كارت، ومن غير اشتراك.</p>
     </div>
