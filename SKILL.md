@@ -26,7 +26,7 @@ Three tests decide whether a page works in its preset:
 1. **Name the page shape.** Landing, pricing, directory, docs/commands, status, auth, changelog. Each has a fixed anatomy in `references/pages.md`; pick it before you design anything.
 2. **Read the brief for one sentence.** Write the single claim the page makes, in the user's own words. If you cannot, ask. Every section either supports that sentence or gets cut.
 3. **Load the chosen preset.** Copy `assets/presets/<name>.css` into the project as the tokens file and take every surface, colour, family, size, radius, duration and easing from it. The preset decides dark or light, not a second opinion about it. Files: `references/styles.md`.
-4. **Pick the type pairing from the preset** (`references/type.md` for the scale logic): the preset names one display family, one body family and one mono. Arabic: one Arabic family that carries Latin too, and read `references/arabic.md` before you write a single rule.
+4. **Pick the fonts from `references/fonts.md`.** Two families plus one mono, Arabic first in every stack: the preset names a Latin set, and the font file gives the Arabic face that fits it. Check the licence before any font file lands in a project - Google Fonts and Fontshare are free for commercial use, Thmanyah is free but must never be committed or hosted for download, and anything else is commercial until the user shows a licence. Arabic: read `references/arabic.md` before you write a single rule.
 5. **Lay out the skeleton** (`references/layout.md`): nav height and section rhythm come from the preset (68px/96-160px is editorial-dark's, not a universal), then hero, proof strip, bento or feature rows, one closing CTA, footer with the wordmark. If the site has more than one page, take the page map from `references/pages.md` so the header and footer link every page that exists.
 6. **Write the copy before the visuals.** Label (2-4 words) / headline (2 lines, one idea) / subline (1-2 lines, max 90 characters) / one CTA verb. No "Lorem", no invented numbers.
 7. **Add motion last** (`references/motion.md`): one entrance per section, stagger 60-80ms, 150-200ms hovers, everything transform/opacity only, and a `prefers-reduced-motion` block.
@@ -41,6 +41,7 @@ Three tests decide whether a page works in its preset:
 - One preset per site, chosen by the user before any CSS, and no value taken from another preset. To change the look, swap the preset file whole - never edit ten values toward a second style (`references/styles.md`).
 - Display type gets negative tracking in Latin (-0.02 to -0.045em, as the preset sets it) and zero tracking in Arabic. Arabic also gets line-height 1.15-1.3 where Latin gets 0.95-1.05.
 - Body text never below 16px on phones, 15px on desktop marketing pages, 14px in product UI.
+- The Arabic family comes first in every font stack, before the Latin one. Two families plus one mono, and the licence is checked before the file is in the project (`references/fonts.md`). Thmanyah (خط ثمانية) is never committed, bundled or hosted for download.
 - Borders, not shadows, on dark surfaces: `1px solid rgba(255,255,255,.08)`. A shadow on near-black is invisible dirt. A soft shadow belongs to `soft-product` only.
 - Two radii maximum in a section: pill for controls, 16-24px for panels.
 - No more than two font weights per family, plus the mono.
@@ -58,6 +59,7 @@ Three tests decide whether a page works in its preset:
 ## Files
 
 - `references/styles.md` - the six presets, the ask-first question, variant mode, the lock rules and the fonts each one substitutes.
+- `references/fonts.md` - the Arabic and Latin short lists with the licence and the source for each, the six preset pairings, Thmanyah's own terms, and the self-hosting recipe.
 - `references/type.md` - scale, weights, tracking, line-height, pairings, inline media in a headline.
 - `references/color.md` - dark and light palettes, accent choice, borders, gradients that do not look cheap.
 - `references/layout.md` - grid, section rhythm, hero/bento/feature/footer recipes, responsive rules.

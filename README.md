@@ -14,6 +14,7 @@ A page is done when it looks chosen, reads clean and has no open HIGH finding.
 | --- | --- |
 | `SKILL.md` | The method: ask which style, then the eleven steps, the non-negotiables, the done test |
 | `references/styles.md` | The six presets, the ask-first question, variant mode, the lock rules, the font substitutions |
+| `references/fonts.md` | The Arabic and Latin short lists with licences and sources, the six preset pairings, Thmanyah's terms, the self-hosting recipe |
 | `references/type.md` | Scale, weights, tracking, line-height, font pairings, media inside a headline |
 | `references/color.md` | Dark and light palettes, accent choice, borders over shadows, contrast |
 | `references/layout.md` | Grid, section rhythm, hero, bento, feature rows, footer, responsive rules |
@@ -33,7 +34,7 @@ A page is done when it looks chosen, reads clean and has no open HIGH finding.
 
 Point an agent at `SKILL.md` and ask for the page: "build a landing page / pricing page / docs page in this style". It will ask which of the six you want first. Or open a preset in `assets/presets/`, copy it into your project, and open `assets/starter.html` (editorial-dark) to see one built out.
 
-Arabic is a first-class case here: the tracking, line-height, weight and bidi rules in `references/arabic.md` are what stop a copied Latin layout from breaking in Arabic.
+Arabic is a first-class case here: the tracking, line-height, weight and bidi rules in `references/arabic.md` are what stop a copied Latin layout from breaking in Arabic, and `references/fonts.md` gives the Arabic face for each preset - including خط ثمانية, with the licence terms that decide how it may be used.
 
 ## Licence
 
