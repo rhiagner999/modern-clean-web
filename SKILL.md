@@ -28,7 +28,8 @@ Three tests decide whether a page is in the look:
 6. **Write the copy before the visuals.** Label (2-4 words) / headline (2 lines, one idea) / subline (1-2 lines, max 90 characters) / one CTA verb. No "Lorem", no invented numbers.
 7. **Add motion last** (`references/motion.md`): one entrance per section, stagger 60-80ms, 150-200ms hovers, everything transform/opacity only, and a `prefers-reduced-motion` block.
 8. **Run the unslop pass** (`references/unslop.md`): audit for the visual, copy and Arabic tells, write the five-line direction, and fix what the findings justify. A tell is a default nobody chose, not proof a machine wrote it - fix, never accuse.
-9. **Run the checklist** (`references/checklist.md`) at 390, 768 and 1280px. Fix, then ship.
+9. **Run the clean-code pass** (`references/clean-code.md`): delete, rename, extract, flatten, tokenise. The page you hand over is source, not a screenshot - a stranger has to find the line to change in one search.
+10. **Run the checklist** (`references/checklist.md`) at 390, 768 and 1280px. Fix, then ship.
 
 ## Rules that never bend
 
@@ -40,6 +41,9 @@ Three tests decide whether a page is in the look:
 - No more than two font weights per family, plus the mono.
 - Every image is the real product, a real screenshot, or a real object. No stock people, no 3D blobs, no emoji as icons.
 - Nothing on the page is a default nobody chose. Before shipping, every choice must trace to the subject (`references/unslop.md`).
+- Raw values live in `tokens.css` and nowhere else: no hex, px or ms in a component file, no magic number, no `!important` outside one documented utility.
+- Markup is semantic before it is styled: one `h1`, landmarks, a real `<button>` or `<a>` behind every control, a `<label for>` on every input, `alt` that says what the image means.
+- Nothing dead ships: no commented-out markup, no unused CSS, no `console.log`, no second way to do the same thing in the same file.
 - Contrast: body 4.5:1 minimum, display 3:1 minimum. Check the accent against its surface before using it for text.
 - One CTA per screen, repeated word-for-word. Two different CTAs on a hero is a decision the reader should not have to make.
 
@@ -52,6 +56,7 @@ Three tests decide whether a page is in the look:
 - `references/motion.md` - measured easings and durations, reveal and stagger code, reduced motion.
 - `references/arabic.md` - the Arabic/RTL adaptations. Read this for any Arabic site.
 - `references/unslop.md` - the anti-default pass: visual, copy and Arabic tells with exact fixes, the direction step, the anti-default gate, the hero rules, the render pass.
+- `references/clean-code.md` - the source-quality pass: names, file structure, semantic HTML, CSS and JS rules, duplication, comments, the refactor order, the gate and the self-audit.
 - `references/checklist.md` - the pre-ship checklist.
 - `references/sources.md` - the measured corpus: site, fonts, colours, radii, easings, durations, including probot.io for the product register.
 - `assets/tokens.css` - copy-paste tokens and primitives.
@@ -63,4 +68,5 @@ Three tests decide whether a page is in the look:
 - It reads correctly at 390px, 768px and 1280px with no horizontal scroll.
 - Every fact, price, name and date on it is real and checked.
 - Motion respects reduced-motion, and no animation runs on scroll-jacking or blocks reading.
+- The source passes the gate in `references/clean-code.md`: tokens only, no dead code, no magic numbers, semantic markup.
 - The checklist in `references/checklist.md` is green.

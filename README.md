@@ -4,11 +4,13 @@ A working skill for building websites in the current "modern clean" look: near-b
 
 The numbers are measured from live sites' own CSS, not guessed from screenshots: Framer, Vercel, Linear, Raycast, Resend, Cal.com, Sam Dukes, probot.io and vetox.io. `references/sources.md` records what was read and when.
 
+Two passes sit on top of the visual method: an unslop pass that removes the defaults nobody chose, and a clean-code pass that makes the source changeable. A page is done when it looks chosen and reads clean.
+
 ## What is inside
 
 | Path | What it is |
 | --- | --- |
-| `SKILL.md` | The method: the eight steps, the non-negotiables, the done test |
+| `SKILL.md` | The method: the ten steps, the non-negotiables, the done test |
 | `references/type.md` | Scale, weights, tracking, line-height, font pairings, media inside a headline |
 | `references/color.md` | Dark and light palettes, accent choice, borders over shadows, contrast |
 | `references/layout.md` | Grid, section rhythm, hero, bento, feature rows, footer, responsive rules |
@@ -16,6 +18,7 @@ The numbers are measured from live sites' own CSS, not guessed from screenshots:
 | `references/arabic.md` | The Arabic/RTL adaptations: no tracking, no caps, taller lines, font choices, bidi |
 | `references/pages.md` | The two registers and the anatomy of pricing, directory, docs, status, auth, changelog |
 | `references/unslop.md` | The anti-default pass: visual, copy and Arabic tells with fixes, the direction step, the hero rules, the render pass |
+| `references/clean-code.md` | The source pass: names, file structure, semantic HTML, CSS and JS rules, duplication, the refactor order, the gate, the self-audit |
 | `references/checklist.md` | The pre-ship checklist |
 | `assets/tokens.css` | Tokens and primitives to copy into a project |
 | `assets/starter.html` | A complete Arabic RTL one-page site built with the skill, including a pricing section |
