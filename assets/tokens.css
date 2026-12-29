@@ -55,6 +55,36 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+
+/* ---- Ramp architecture (use this for a multi-page or product site) ----
+   Components reference only the semantic aliases, never a ramp step. */
+:root {
+  --n-25:#0d0d0e; --n-50:#111113; --n-100:#28282a; --n-300:#424245;
+  --n-400:#58585c; --n-500:#6e6f73; --n-600:#848589; --n-700:#9a9ba0; --n-800:#c6c7ce;
+
+  --b-50:#174a91; --b-200:#1168e4; --b-300:#2386f8; --b-400:#2f9fff; --b-500:#56beff; --b-600:#8cd6ff;
+
+  --color-canvas: var(--n-25);
+  --color-surface: var(--n-50);
+  --color-control: var(--n-100);
+  --color-fg: var(--n-800);
+  --color-fg-muted: var(--n-600);
+  --color-brand: var(--b-300);
+  --color-brand-strong: var(--b-200);
+  --color-danger: #ea4741;
+
+  --neutral-lift: 0%;
+  --r-xs:.125rem; --r-sm:.25rem; --r-md:.375rem; --r-lg:.5rem; --r-xl:.75rem; --r-input:.625rem;
+  --t-xs:.75rem; --t-sm:.875rem; --t-base:.9375rem; --t-lg:1.125rem; --t-xl:1.25rem;
+  --t-2xl:1.5rem; --t-3xl:1.875rem; --t-4xl:2.25rem; --t-5xl:3rem; --t-6xl:3.75rem; --t-7xl:4.5rem;
+  --header:3.5rem; --sidebar:18.875rem;
+}
+
+/* lift a surface instead of picking a new hex */
+.surface { background: color-mix(in oklab, var(--color-control), white var(--neutral-lift)); }
+.surface:hover { --neutral-lift: 3%; }
+.surface:active { --neutral-lift: 6%; }
+
 /* Arabic: no tracking, no caps, taller lines. See references/arabic.md */
 [lang="ar"], [lang="ar"] * { letter-spacing: 0 !important; text-transform: none; font-style: normal; }
 [lang="ar"] { line-height: 1.75; }
