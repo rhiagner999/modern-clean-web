@@ -65,6 +65,21 @@ The full pass is in `unslop.md`: the visual tells, the copy tells, the Arabic te
 - [ ] Fonts: two families maximum, `display=swap`, and only the weights used.
 - [ ] No animation library for what 30 lines of CSS and one IntersectionObserver can do.
 
+## Clean source (any one of these and the page is not finished)
+
+The full pass is in `clean-code.md`. This list is the short version.
+
+- [ ] No raw hex, px or ms outside `tokens.css`.
+- [ ] No `!important` outside one documented utility.
+- [ ] No `style="..."` or `onclick="..."` in the HTML.
+- [ ] No `div` acting as a button; real `<button>` / `<a href>` behind every control.
+- [ ] One `h1`, landmarks, no skipped heading levels, `<label for>` on every input.
+- [ ] No magic numbers (`margin-top: -37px`) and no dead CSS.
+- [ ] No commented-out markup, no unused JS, no `console.log` shipped.
+- [ ] No function that needs "and" to describe it.
+- [ ] One source of truth for data (plans, counts, filters), not three literals.
+- [ ] Empty state, long text and missing image all handled.
+
 ## Content
 
 - [ ] Every name, price, date and claim is real and checked.

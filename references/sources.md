@@ -88,6 +88,19 @@ Every family recommended in `type.md` was checked against the Google Fonts CSS A
 
 The Arabic tells, the direction questions for Arabic products and the merge into one pass are this skill's own.
 
+## The clean-code material
+
+`references/clean-code.md` folds the published clean-code skills into this skill's own case: a static site with tokens, semantic HTML and plain JS. Read on 29 Dec 2026:
+
+- `https://github.com/bcastelino/agent-skills-kit/blob/main/skills/clean-code/SKILL.md` - the book's chapters as checkable rules: intention-revealing names, do one thing, arguments, comments as failure, the newspaper metaphor, Law of Demeter.
+- `https://github.com/florianbuetow/claude-code/blob/main/plugins/clean-code/skills/clean-code/SKILL.md` - the nine-dimension audit (naming, functions, comments, formatting, objects-data, error handling, boundaries, unit tests, concurrency) and the explicit "this reports, it does not rewrite" stance.
+- `https://github.com/dxta/claude-code-skills/blob/main/core/clean-code/SKILL.md` - the operating stance this file adopts: preserve behaviour first, project conventions over generic rules, touch only what you touched, Boy Scout rule, verify before claiming clean.
+- `https://github.com/asyrafhussin/agent-skills/blob/main/skills/clean-code-principles/SKILL.md` - DRY, KISS, YAGNI, fail-fast and separation of concerns as priority-ordered categories.
+- The origin of all of them: Robert C. Martin, *Clean Code* (2008) - names, small functions, comments, formatting, error handling, F.I.R.S.T. tests.
+- Listed in search results and not opened in full: `nghorbani/clean-code-skill`, `markoa/clean-code-skill`, `ertugrul-dmr/clean-code-skills`, `hatlesswizard/clean-code-skills`, `ao92265/claude-code-playbook`, `davila7/claude-code-templates`.
+
+The front-end half is this skill's own: tokens-only CSS, flat specificity, logical properties for RTL, semantic landmarks, `dataset` over index lookups, the three-strikes duplication rule, the ordered refactor pass, and the gate list. The published skills are written for application code and libraries; a hand-built site needs the same discipline applied to markup, cascade and DOM, which none of them cover.
+
 ## Limits of this evidence
 
 The measurements are of what the sites ship today; sites change. Type sizes on marketing pages are frequently responsive, so the numbers above are the largest static declaration found, not necessarily what renders at 1440px. Screenshots cannot give exact values, which is why nothing in this skill is derived from the screenshots alone.
