@@ -19,8 +19,8 @@
   --lift:6%;                    /* color-mix lift for hover/active surfaces */
 
   /* type */
-  --font-display:"Inter Tight","Inter",system-ui,sans-serif;
-  --font-sans:"Inter",system-ui,sans-serif;
+  --font-display:"Alexandria","Inter Tight","Inter",system-ui,sans-serif;
+  --font-sans:"IBM Plex Sans Arabic","Inter",system-ui,sans-serif;
   --font-mono:"JetBrains Mono",ui-monospace,monospace;
   --display:clamp(56px,9vw,124px);
   --h2:clamp(28px,3.4vw,44px);
@@ -54,5 +54,6 @@
   --stagger:70ms;
 }
 
+   Arabic first in every stack: the Arabic family comes before the Latin one (references/fonts.md).
 /* never in this preset: a serif display, radius 0 panels, a second accent,
    pastel tints, a 2px border, a shadow under a card. */

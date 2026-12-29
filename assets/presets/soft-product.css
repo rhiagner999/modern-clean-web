@@ -20,8 +20,8 @@
   --lift:2%;
 
   /* type */
-  --font-display:"Manrope","Inter",system-ui,sans-serif;
-  --font-sans:"Inter",system-ui,sans-serif;
+  --font-display:"Alexandria","Manrope","Inter",system-ui,sans-serif;
+  --font-sans:"Readex Pro","Inter",system-ui,sans-serif;
   --font-mono:"Geist Mono","JetBrains Mono",ui-monospace,monospace;
   --display:clamp(44px,6vw,88px);
   --h2:clamp(26px,3vw,36px);
@@ -55,5 +55,6 @@
   --stagger:60ms;
 }
 
+   Arabic first in every stack: the Arabic family comes before the Latin one (references/fonts.md).
 /* never in this preset: a serif display, a 0px control radius, a near-black page,
    a display line above 100px, borders on both the card and its container. */

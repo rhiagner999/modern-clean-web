@@ -20,9 +20,9 @@
   --lift:2%;
 
   /* type */
-  --font-display:"Inter Tight","Inter",system-ui,sans-serif;
+  --font-display:"Changa","Inter Tight","Inter",system-ui,sans-serif;
   --font-serif:"Instrument Serif",Georgia,serif;  /* the one italic line allowed */
-  --font-sans:"Inter",system-ui,sans-serif;
+  --font-sans:"IBM Plex Sans Arabic","Inter",system-ui,sans-serif;
   --font-mono:"JetBrains Mono",ui-monospace,monospace;
   --display:clamp(56px,12vw,200px);
   --h2:clamp(28px,3vw,40px);
@@ -56,5 +56,6 @@
   --stagger:60ms;
 }
 
+   Arabic first in every stack: the Arabic family comes before the Latin one (references/fonts.md).
 /* never in this preset: a pill button, a card with a 16px+ radius, a coloured accent
    on more than one element, a shadow, a centred hero. */

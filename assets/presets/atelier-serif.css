@@ -20,8 +20,8 @@
   --lift:3%;
 
   /* type */
-  --font-display:"Baskervville","Instrument Serif",Georgia,serif;
-  --font-sans:"Inter",system-ui,sans-serif;
+  --font-display:"Amiri","Baskervville","Instrument Serif",Georgia,serif;
+  --font-sans:"Almarai","Inter",system-ui,sans-serif;
   --font-mono:"JetBrains Mono",ui-monospace,monospace;
   --display:clamp(52px,10vw,160px);
   --h2:clamp(30px,4vw,56px);
@@ -55,5 +55,6 @@
   --stagger:80ms;
 }
 
+   Arabic first in every stack: the Arabic family comes before the Latin one (references/fonts.md).
 /* never in this preset: a mono display line, a pill CTA with a bright fill,
    a 20px+ panel radius, a dark section inside a light page, a second typeface for body. */

@@ -20,9 +20,9 @@
   --lift:8%;
 
   /* type */
-  --font-display:"Bagel Fat One","Inter Tight",system-ui,sans-serif;
+  --font-display:"Lalezar","Bagel Fat One","Inter Tight",system-ui,sans-serif;
   --font-pixel:"Jersey 10",var(--font-display);   /* numerals and badges only */
-  --font-sans:"Manrope","Inter",system-ui,sans-serif;
+  --font-sans:"Almarai","Manrope","Inter",system-ui,sans-serif;
   --font-mono:"Chivo Mono","JetBrains Mono",ui-monospace,monospace;
   --display:clamp(44px,7vw,80px);
   --h2:clamp(26px,3.2vw,44px);
@@ -56,5 +56,6 @@
   --stagger:50ms;
 }
 
+   Arabic first in every stack: the Arabic family comes before the Latin one (references/fonts.md).
 /* never in this preset: a light page, a 1px hairline border, a serif display,
    three display faces at once, a soft pastel accent. */

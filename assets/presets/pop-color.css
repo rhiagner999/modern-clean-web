@@ -20,9 +20,9 @@
   --lift:4%;
 
   /* type */
-  --font-display:"Inter Tight","Manrope",system-ui,sans-serif;
+  --font-display:"Baloo Bhaijaan 2","Inter Tight","Manrope",system-ui,sans-serif;
   --font-soft:"Fraunces",Georgia,serif;   /* the soft serif accent, one line only */
-  --font-sans:"Inter",system-ui,sans-serif;
+  --font-sans:"Cairo","Inter",system-ui,sans-serif;
   --font-mono:"JetBrains Mono",ui-monospace,monospace;
   --display:clamp(44px,8vw,96px);
   --h2:clamp(26px,3.4vw,44px);
@@ -56,5 +56,6 @@
   --stagger:70ms;
 }
 
+   Arabic first in every stack: the Arabic family comes before the Latin one (references/fonts.md).
 /* never in this preset: three accents in one page, a near-black section,
    a 0px control radius, a mono display line, a shadow under a coloured block. */
