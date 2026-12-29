@@ -77,6 +77,17 @@ Every family recommended in `type.md` was checked against the Google Fonts CSS A
 
 `https://godly.website/` (redirects, alive), `https://minimal.gallery/` (opened), `https://www.onepagelove.com/`, `https://www.awwwards.com/`. Framer's own showcase and template market is the fastest place to see this look applied to real products, which is why the second reference screenshot comes from that class.
 
+## The unslop material
+
+`references/unslop.md` merges the published anti-slop skills with this skill's own type, colour and Arabic rules. Read on 29 Dec 2026:
+
+- `https://github.com/Larry-Yu-Lab/unslop` - the UI skill and its `design-tells.md` catalog (the palette, dark-mode, glass, hero, card, icon and copy tells table).
+- `https://github.com/SalvatoreCampagnese/unslop-skill` - the two-mode skill (UI and prose), its "a tell is evidence of a default nobody chose" framing, the five-line direction step, the anti-default gate, the hero rules and the render-audit habits.
+- `https://github.com/cursor/plugins/blob/main/pstack/skills/unslop/SKILL.md` - the numbered prose rules (trailing `-ing`, forced triples, synonym cycling, em dashes, hedge stacking).
+- Also listed in search results and not opened in full: `nattergabriel/unslop`, `CS15801/anti-ai-slop`, `Pacheche/unslop-anything`, `RemiPelloux/unslop` (its exact-value bans are summarised in the search excerpts).
+
+The Arabic tells, the direction questions for Arabic products and the merge into one pass are this skill's own.
+
 ## Limits of this evidence
 
 The measurements are of what the sites ship today; sites change. Type sizes on marketing pages are frequently responsive, so the numbers above are the largest static declaration found, not necessarily what renders at 1440px. Screenshots cannot give exact values, which is why nothing in this skill is derived from the screenshots alone.

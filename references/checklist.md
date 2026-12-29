@@ -15,6 +15,8 @@ Run this before showing the page. Every line is a defect if it fails.
 
 ## Anti-slop (any one of these and it looks generated)
 
+The full pass is in `unslop.md`: the visual tells, the copy tells, the Arabic tells, the direction step and the render pass. This list is the short version.
+
 - [ ] No blue-to-purple gradient anywhere.
 - [ ] No glassmorphism over a gradient.
 - [ ] No emoji used as an icon.
@@ -25,6 +27,11 @@ Run this before showing the page. Every line is a defect if it fails.
 - [ ] No more than two font weights per family.
 - [ ] No centred paragraph longer than two lines.
 - [ ] No animation on everything - one entrance per section.
+- [ ] No gradient text on the hero, no glass cards on ordinary content.
+- [ ] No card with both a shadow and a `scale` hover.
+- [ ] Every number on the page is real, or marked as a placeholder.
+- [ ] Arabic copy is not translated marketing ("ارتقِ بتجربتك", "أطلق العنان").
+- [ ] Flex and grid children have `min-width: 0`; text containers use `min-height`.
 
 ## Responsive
 
